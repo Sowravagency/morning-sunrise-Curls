@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>🌅 Good Morning Sarala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="stage" id="stage">
+    <!-- Full High-DPI HD Animation Canvas -->
+    <canvas id="hdCanvas"></canvas>
+
+    <!-- Top Glass HUD -->
+    <header class="hud">
+      <div class="pill">
+        <span>🌅</span>
+        <span>Morning Beach</span>
+      </div>
+      <button class="pill sound-btn" id="soundBtn" type="button" aria-label="Toggle sound">
+        <span id="soundText">🔊 Sound: On</span>
+      </button>
+    </header>
+
+    <!-- One Simple Cute Task Overlay -->
+    <section class="task-overlay" id="taskOverlay">
+      <div class="glass-card">
+        <div class="task-tag">✨ Morning Wish ✨</div>
+        <h1 class="task-prompt">Tap the sleepy seashell to wake up the sunrise!</h1>
+        <button class="shell-btn" id="shellBtn" type="button" aria-label="Tap the sleepy seashell">
+          <!-- Cute HD Vector Seashell SVG -->
+          <svg viewBox="0 0 120 110" class="hd-shell" aria-hidden="true">
+            <defs>
+              <linearGradient id="shellGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffe6f2" />
+                <stop offset="55%" stop-color="#ffb8da" />
+                <stop offset="100%" stop-color="#ff80bd" />
+              </linearGradient>
+            </defs>
+            <path d="M60 12 C28 12 10 38 14 64 C18 82 36 90 46 94 L42 102 Q60 106 78 102 L74 94 C84 90 102 82 106 64 C110 38 92 12 60 12 Z" fill="url(#shellGrad)" stroke="#fff5fa" stroke-width="3" />
+            <!-- Shell ridges -->
+            <path d="M60 14 L60 92 M42 19 L52 92 M78 19 L68 92 M25 34 L46 90 M95 34 L74 90" stroke="#ff66ad" stroke-width="2.2" stroke-linecap="round" opacity="0.45" />
+            <!-- Cute kawaii sleepy/happy face -->
+            <circle cx="46" cy="60" r="3.4" fill="#4a2040" />
+            <circle cx="74" cy="60" r="3.4" fill="#4a2040" />
+            <circle cx="44.8" cy="58.8" r="1.2" fill="#ffffff" />
+            <circle cx="72.8" cy="58.8" r="1.2" fill="#ffffff" />
+            <ellipse cx="39" cy="66" rx="5" ry="3" fill="#ff6699" opacity="0.55" />
+            <ellipse cx="81" cy="66" rx="5" ry="3" fill="#ff6699" opacity="0.55" />
+            <path d="M55 66 Q60 72 65 66" stroke="#4a2040" stroke-width="2.6" fill="none" stroke-linecap="round" />
+          </svg>
+          <span class="tap-hint">Tap Me 🐚</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Good Morning Sarala HD Banner -->
+    <section class="morning-banner" id="morningBanner">
+      <div class="banner-inner">
+        <h2 class="greeting-text">Good morning Sarala</h2>
+        <p class="greeting-sub">☀️ Wishing you a bright, peaceful &amp; happy day 🌊</p>
+      </div>
+      <button class="pill replay-btn" id="replayBtn" type="button">↺ Replay Sunrise</button>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
